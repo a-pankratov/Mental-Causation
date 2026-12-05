@@ -1,16 +1,51 @@
 {
-  "title": "Топологическая архитектура ментальной каузальности: аппарат пучков, этальных пространств и калибровочных связностей в теории бессубстратной онто-информации",
-  "version": "1.0.0",
-  "access_right": "open",
+  "title": "Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information",
   "upload_type": "publication",
   "publication_type": "preprint",
+  "publication_date": "2026-12-05",
   "creators": [
     {
-      "name": "Анатолий Панкратов",
+      "name": "Pankratov, Anatoly",
       "orcid": "0009-0001-2072-1599"
     }
   ],
+  "description": "<p><strong>Abstract</strong></p><p>This paper proposes a formal topological resolution to the problem of downward mental causation, reconciling autonomous volitional agency with the causal closure of the physical world. Building upon the foundational research programme of <strong>carrier-free onto-information (OI)</strong>, the study replaces traditional force-based models of mind&ndash;matter interaction with the mathematical apparatus of sheaf theory, &eacute;tale spaces, and gauge connections. The emergent physical chronotope is modeled as the base space of an <strong>Action Framework (X<sub>AF</sub>)</strong>, over which the &eacute;tale space (E<sub>LF</sub>) of the sheaf of onto-information&mdash;explicating the alethic meta-topology of the <strong>Logic Framework (LF)</strong>&mdash;is fibered. We demonstrate that at the microphysical level of neurophysiological processes, the variational functional of the extended Principle of Least Action exhibits fundamental gauge degeneracy (&delta;S = 0). Qualia (&Psi;<sub>noet</sub>), conceptualized as an ultra-compressed noetic macrocode optimized to bypass the Landauer thermodynamic limit within the brain's metabolic ceiling (&approx; 20 W), execute an energy-free vertical gauge transformation (g &isin; G<sub>LF</sub>) within the stalks of the &eacute;tale space. By reconfiguring the gauge connection of <strong>Synchronous Informational Resonance (D<sub>SIR</sub>)</strong> and trivializing &Ccaron;ech cohomology obstructions (H<sup>1</sup>), a volitional act modifies local boundary conditions&mdash;<strong>Contextual Topological Invariants (CTIs)</strong>&mdash;guiding the iterative cascade of <strong>Synchronous Onto-Initiations (SOIs)</strong> along a selected horizontal lift. We prove that under this mechanism, the stress-energy tensor of the physical world remains strictly divergence-free (&nabla;<sub>&mu;</sub>T<sup>&mu;&nu;</sup> = 0), dissolving Jaegwon Kim's causal exclusion dilemma while overcoming the computational and thermodynamic limitations of Integrated Information Theory (IIT) and Orchestrated Objective Reduction (Orch-OR).</p><hr><p><strong>Аннотация</strong></p><p>В работе предлагается формальное топологическое решение проблемы нисходящей ментальной каузальности, примиряющее автономную волевую агентность с причинной замкнутостью физического мира. Опираясь на исследовательскую программу <strong>бессубстратной онто-информации (OI)</strong>, исследование заменяет традиционные силовые модели взаимодействия сознания и материи математическим аппаратом теории пучков, этальных пространств и калибровочных связностей. Эмерджентный физический хронотоп моделируется как базовое пространство <strong>Каркаса Действия (X<sub>AF</sub>)</strong>, над которым расслоено этальное пространство (E<sub>LF</sub>) пучка онто-информации. Показано, что на микрофизическом уровне нейрофизиологических процессов вариационный функционал обобщённого Принципа Наименьшего Действия обладает фундаментальным калибровочным вырождением (&delta;S = 0). Квалиа (&Psi;<sub>noet</sub>), концептуализированные как предельно сжатый ноэтический макрокод, оптимизированный для обхода термодинамического предела Ландауэра (&approx; 20 Вт), осуществляют безэнергетическое вертикальное калибровочное преобразование (g &isin; G<sub>LF</sub>) внутри слоёв этального пространства. Перестраивая связность <strong>Синхронного Информационного Резонанса (D<sub>SIR</sub>)</strong> и тривиализируя препятствия когомологий Чеха (H<sup>1</sup>), волевой акт модифицирует локальные граничные условия (CTI), направляя итерационный каскад <strong>Синхронных Онто-Инициаций (SOI)</strong> вдоль выбранного горизонтального лифта при строгом сохранении бездивергентности тензора энергии-импульса (&nabla;<sub>&mu;</sub>T<sup>&mu;&nu;</sup> = 0).</p><hr><p><strong>Research Programme: Carrier-Free Onto-Information (OI)</strong></p><ul><li><strong>Foundational Core:</strong> <em>Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation</em> &mdash; <a href=\"https://doi.org\">https://doi.org</a></li><li><strong>Related Studies in the Programme:</strong><ul><li><em>The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit</em> &mdash; <a href=\"https://doi.org\">https://doi.org</a></li><li><em>Sheaf Macrosociology: High-Level Emergent Onto-Complexes and the Non-Forceful Mechanics of Institutional Control</em> &mdash; <a href=\"https://doi.org\">https://doi.org</a></li><li><em>The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information</em> &mdash; <a href=\"https://doi.org\">https://doi.org</a></li><li><em>Topological Architecture of Mental Causation: Sheaf Theory, &Eacute;tale Spaces, and Gauge Connections in Carrier-Free Onto-Information</em> (This Deposit)</li></ul></li></ul>",
+  "keywords": [
+    "mental causation",
+    "causal exclusion problem",
+    "carrier-free onto-information",
+    "sheaf theory",
+    "étale space",
+    "Čech cohomology",
+    "qualia",
+    "Principle of Least Action",
+    "Landauer's principle",
+    "ontic structural realism",
+    "gauge connection"
+  ],
   "license": "cc-by-4.0",
-  "description": "Формальное решение проблемы ментальной каузальности через теорию пучков, этальных пространств и калибровочных связностей. Квалиа работают как безэнергетический селектор на вырожденных траекториях принципа наименьшего действия, сохраняя причинную замкнутость физического мира (∇μTμν = 0) и обходя предел Ландауэра.",
-  "language": "rus"
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24793964",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24807938",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24849504",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24852725",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    }
+  ]
 }
