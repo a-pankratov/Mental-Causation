@@ -1,9 +1,9 @@
-# Ontological & Mathematical Glossary: Theory of Carrier-Free Onto-Information (OI)
-# Онтологический и математический глоссарий: Теория бессубстратной онто-информации (OI)
+# Ontological & Mathematical Glossary: Theory of Carrier-Free Onto-Information (OI) (v3)
+# Онтологический и математический глоссарий: Теория бессубстратной онто-информации (OI) (v3)
 
-This document establishes the bilingual (English–Russian) terminological standard used across the trilogy on the Theory of Carrier-Free Onto-Information, Consciousness, and Sheaf Macrosociology.
+This document establishes the bilingual (English–Russian) terminological standard used across the research programme on the Theory of Carrier-Free Onto-Information (OI).
 
-Настоящий документ фиксирует двуязычный (англо-русский) терминологический стандарт, используемый в трилогии по теории бессубстратной онто-информации, философии сознания и пучковой макросоциологии.
+Настоящий документ фиксирует двуязычный (англо-русский) терминологический стандарт, используемый в исследовательской программе по теории бессубстратной онто-информации (OI).
 
 ---
 
@@ -42,6 +42,7 @@ This document establishes the bilingual (English–Russian) terminological stand
 | **Čech cohomology ($\check{H}^n$)** | **Когомологии Чеха** | Algebraic-topological tool detecting obstructions to global gluing ($\check{H}^1 \neq 0$ in contextual quantum systems, hyperinflation, or dual power; $\check{H}^1 = 0$ in stable macro-objects and legitimate institutions). / Топологический инструмент выявления препятствий к глобальной склейке ($\check{H}^1 \neq 0$ в контекстуальных квантовых системах, гиперинфляции и при двоевластии; $\check{H}^1 = 0$ в стабильных макрообъектах и легитимных институтах). |
 | **Čech 1-cocycle ($(\delta s)_{ij}$)** | **1-коцикл Чеха** | Difference between restriction maps of local sections on overlapping contexts $U_i \cap U_j$; measures local institutional contradiction or crisis. / Разность морфизмов ограничения локальных сечений на пересечении контекстов $U_i \cap U_j$; мера локального институционального противоречия или кризиса. |
 | **Universal Topos ($\mathcal{E}$)** | **Универсальный топос** | Categorical analogue of set-theoretic universe serving as the timeless habitat of Free Onto-Complexes. / Категорный аналог пространства множеств, выступающий вневременной средой существования Свободных Онто-Комплексов. |
+| **Étale space ($E_{\mathrm{LF}}$)** | **Этальное пространство** | Disjoint union of all stalks of the sheaf $\mathcal{F}$ over the base space $X_{\mathrm{AF}}$, providing a fibered geometric explication of the Logic Framework (LF) over spacetime. / Дизъюнктное объединение всех слоёв пучка $\mathcal{F}$ над базовым пространством $X_{\mathrm{AF}}$, задающее расслоенную геометрическую экспликацию Логического Каркаса (LF) над пространством-временем. |
 
 ---
 
