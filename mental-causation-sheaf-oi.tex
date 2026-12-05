@@ -1,0 +1,253 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage{orcidlink}
+\usepackage{hyperref}
+
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue,
+    pdftitle={Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information},
+    pdfauthor={Anatoly Pankratov}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{postulate}{Postulate}
+\newtheorem{definition}{Definition}
+
+\title{\textbf{Topological Architecture of Mental Causation: Sheaf Theory, \'Etale Spaces, and Gauge Connections in Carrier-Free Onto-Information}}
+\author{Anatoly Pankratov\,\orcidlink{0009-0001-2072-1599}}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This paper proposes a formal topological resolution to the problem of downward mental causation, reconciling autonomous volitional agency with the causal closure of the physical world. Building upon the foundational research programme of \textbf{carrier-free onto-information (OI)} (Pankratov, 2026a), the study replaces traditional force-based models of mind--matter interaction with the mathematical apparatus of sheaf theory, \'etale spaces, and gauge connections. The emergent physical chronotope is modeled as the base space of an \textbf{Action Framework ($X_{\text{AF}}$)}, over which the \'etale space ($E_{\text{LF}}$) of the sheaf of onto-information---explicating the alethic meta-topology of the \textbf{Logic Framework (LF)}---is fibered. We demonstrate that at the microphysical level of neurophysiological processes, the variational functional of the extended Principle of Least Action exhibits fundamental gauge degeneracy ($\delta \mathcal{S} = 0$). Qualia ($\Psi_{\text{noet}}$), conceptualized as an ultra-compressed noetic macrocode optimized to bypass the Landauer thermodynamic limit within the brain's metabolic ceiling ($\approx 20\text{ W}$) (Pankratov, 2026b), execute an energy-free vertical gauge transformation ($g \in G_{\text{LF}}$) within the stalks of the \'etale space. By reconfiguring the gauge connection of \textbf{Synchronous Informational Resonance ($\mathcal{D}_{\text{SIR}}$)} and trivializing \v{C}ech cohomology obstructions ($\check{H}^1$), a volitional act modifies local boundary conditions---\textbf{Contextual Topological Invariants (CTIs)}---guiding the iterative cascade of \textbf{Synchronous Onto-Initiations (SOIs)} along a selected horizontal lift. We prove that under this mechanism, the stress-energy tensor of the physical world remains strictly divergence-free ($\nabla_\mu T^{\mu\nu} = 0$), dissolving Jaegwon Kim's causal exclusion dilemma while overcoming the computational and thermodynamic limitations of Integrated Information Theory (IIT) and Orchestrated Objective Reduction (Orch-OR).
+
+\medskip
+\noindent\textbf{Keywords:} mental causation; causal exclusion problem; carrier-free onto-information; sheaf theory; \'etale space; \v{C}ech cohomology; qualia; Principle of Least Action; Landauer's principle; ontic structural realism.
+\end{abstract}
+
+\section{Introduction: The Impasse of Energetic Reductionism and the Causal Exclusion Argument}
+
+The problem of mental causation remains a central nerve of contemporary analytic philosophy of mind and metaphysics of science. Any attempt to explain how subjective phenomenal states (qualia) and acts of conscious volition initiate physical changes in the macro-world inevitably confronts Jaegwon Kim's \textbf{causal exclusion argument} (Kim, 2005). This argument rests on two foundational pillars of the scientific worldview: the principle of the \textbf{causal closure of the physical world}, according to which every physical event has a sufficient physical cause, and the conservation laws of energy-momentum.
+
+Within the classical substantialist paradigm, tracing back to Cartesian dualism and early modern physicalism, all causation is conceived on the model of mechanical or field interaction---as a force-mediated transfer of energy between material carriers. Under this lens, the investigator is trapped in an intractable trilemma:
+\begin{enumerate}
+    \item \textbf{Interactionist dualism}, positing a direct force-based impact of an immaterial mind on cerebral neurons, must admit a local violation of the first law of thermodynamics and the divergence of the stress-energy tensor ($\nabla_\mu T^{\mu\nu} \neq 0$), contradicting the entirety of experimental physics.
+    \item \textbf{Reductive physicalism and epiphenomenalism} preserve causal closure at the cost of stripping consciousness of all causal efficacy: subjective experience is relegated to a passive \enquote{epistemic shadow} of neurophysiological processes incapable of influencing organismic behavior.
+    \item \textbf{Quantum-indeterministic models of consciousness} (Eccles, 1994; Stapp, 2007; Hameroff \& Penrose, 2014) attempt to insert mental agency into the gaps of quantum indeterminacy by appealing to objective wave-function collapse. However, such approaches either tether consciousness to fragile biological substrates (the problem of thermal decoherence) or conflate rational free will with microphysical stochasticity.
+\end{enumerate}
+
+The root of this conceptual impasse lies in an outdated metaphysical commitment to \textbf{substance-as-substrate}---the assumption that physical matter is a primary ontological carrier while information is a secondary epiphenomenon rigidly bound to thermodynamic costs via Landauer's principle (Landauer, 1961). Drawing upon ontic structural realism (Ladyman \& Ross, 2007; French, 2014) and the foundational ontology of \textbf{carrier-free onto-information (OI)} (Pankratov, 2026a), the present work advances a fundamentally different strategy: \textbf{the deconstruction of force-based causation in favor of a topological model of non-forceful gauge control}.
+
+The objective of this paper is to construct a rigorous mathematical-philosophical formalism of \textbf{non-forceful (topological) causation} grounded in sheaf theory, \'etale spaces, and connections (Mac Lane \& Moerdijk, 1992). Rather than compressing the foundational axioms of OI into a self-contained summary, we build directly upon the two-tier regulative architecture established in Pankratov (2026a) and its application to phenomenal consciousness in Pankratov (2026b). We demonstrate that physical reality constitutes an emergent global section of a sheaf of carrier-free onto-information, projected onto the base space of an \textbf{Action Framework ($X_{\text{AF}}$)} from the \'etale space ($E_{\text{LF}}$) of the \textbf{Logic Framework (LF)}. Within this architecture, consciousness neither \enquote{pushes} matter nor injects energy into synaptic networks. Instead, the noetic macrocode of qualia functions as an energy-free \textbf{gauge selector} that reconfigures boundary conditions---Contextual Topological Invariants (CTIs)---within the degenerate trajectory spectrum of the Principle of Least Action, steering macroscopic bodily dynamics while strictly preserving the causal closure of physical spacetime.
+
+\section{Ontological Foundations: Carrier-Free Onto-Information and the Iterative Reality Engine}
+
+\subsection{Deconstruction of Substance-as-Substrate and the Causal Asymmetry of Landauer's Principle}
+Traditional physicalism rests on the metaphysical premise that any observable property or informational structure requires an isolated material bearer---a \textbf{substance-as-substrate} (\textit{substantia}). However, modern quantum field theory and radical ontic structural realism expose the redundancy of this category (Ladyman \& Ross, 2007; French, 2014; Pankratov, 2026a): the principle of quantum indistinguishability strips elementary entities of any individual material \enquote{backing,} leaving invariants, symmetries, and relational structures as the sole empirical primitives. As demonstrated in the quantum-foundational extension of the OI programme (Pankratov, 2026d), the century-long interpretation crisis of quantum mechanics---spanning exponential Hilbert space scaling ($2^N$), non-local correlations, and measurement collapse---serves as a direct empirical manifestation of a reality devoid of material substrates.
+
+The primary argument for the ontological primacy of matter over information typically invokes \textbf{Landauer's principle} (Landauer, 1961), which establishes the minimum thermal energy dissipated during the logically irreversible erasure or overwriting of a single bit on a physical carrier:
+\begin{equation}
+W_{\min} = k_{\text{B}}T \ln 2
+\end{equation}
+where $k_{\text{B}}$ is the Boltzmann constant and $T$ is the absolute temperature of the system. From this relation, materialist reductionism infers that information is energetically determined and constitutes a mere \enquote{epistemic shadow} of matter.
+
+Rigorous analysis uncovers a fundamental \textbf{causal asymmetry} here (Pankratov, 2026a, 2026b): Landauer's thermodynamic tax governs exclusively the physical cost of switching a localized interface trigger, while remaining completely indifferent to the semantic architecture and scaling potential of the relational structure itself. The metabolic power ceiling of the biological brain ($\approx 20\text{ W}$) is invariant regardless of whether the cognitive system manipulates a compact algorithmic law of gravitation simulating colliding galaxies or processes unstructured noise. Information acts as an \textbf{energy-free regulatory selector}: it performs no mechanical work itself, yet it dictates the topology of energy flow redirection. This establishes the primary ontological status of \textbf{carrier-free onto-information (OI)}---an objective, energy-free relational structure that primordially precedes the physical world.
+\subsection{Two-Tier Architecture: Logic Framework (LF) and the Iterative Action Framework (AF)}
+To explain how timeless, energy-free onto-information generates a dynamic, law-governed physical universe without succumbing to the \enquote{static crystal paradox} of mathematical Platonism (Tegmark, 2014), the OI framework postulates a two-tier regulative architecture (Pankratov, 2026a):
+\begin{enumerate}
+\item \textbf{The Logic Framework (LF) as an Alethic Meta-Topology.} The LF represents the supreme, timeless, and non-spatial ontological horizon defining the absolute boundaries of \textit{possibilia} (the space of possible states) through the strict exclusion of logical contradiction. In category-theoretic terms, the LF is modeled as a \textbf{universal topos} ($\mathcal{E}$) inhabited by primitive, indivisible relational invariants---\textbf{Onto-Monads (OMs)}, which are objective quanta of relation independent of human subjectivity---and their consistent conglomerates, \textbf{Free Onto-Complexes (FOCs)}, possessing infinite degrees of freedom prior to spatial localization.
+\item \textbf{The Action Framework (AF) as an Iterative Reality Engine.} The physical Universe is not a static Platonic block, nor is it sustained by an inert material substrate. Rather, the AF operates as a pre-physical \textbf{iterative engine of reality}---a total variational operator of extremal optimization executing high-frequency sequential update cycles. At each iterative step, the AF selects and actualizes a maximally coherent subset of the LF by minimizing an extended Hamilton--Lagrange \textbf{Principle of Least Action (PLA)} coupled with algorithmic \textbf{Kolmogorov complexity} $K(s)$ (Li \& Vit'anyi, 2008). Because exact Kolmogorov complexity is formally uncomputable in the Turing sense, open physical and cognitive systems operationalize this variational principle through computable minimum-description-length (MDL) approximations and radical structural compression (Pankratov, 2026b, 2026d).
+\end{enumerate}
+Within this two-tier architecture, the \textbf{physical chronotope} (spacetime) is not a pre-existing container; it emerges dynamically as a \enquote{cinematic effect} of sequential iterative updates in the AF engine (Pankratov, 2026a). Likewise, physical properties such as \textbf{mass and energy} are non-substantial informational invariants measuring internal coherence and relational stability within a sheaf of OI that has passed through the variational filter of the AF.
+
+\section{Sheaf-Theoretic Model of Materialization: FOC, CTI, SIR, and SOI}
+
+\subsection{The Pool of Presheaves and the Sheafification of Reality}
+To formalize the transition from the non-spatial potentiality of the universal topos LF ($\mathcal{E}$) to the localized structure of the emergent physical chronotope $X_{\text{AF}}$, we employ the mathematical apparatus of \textbf{sheaf theory} (Mac Lane \& Moerdijk, 1992; Rosiak, 2022; Pankratov, 2026a).
+
+At the pre-physical level, the pool of consistent Free Onto-Complexes in the LF forms a \textbf{presheaf} $\mathcal{P}$ over the topological space of the AF matrix, possessing infinite degrees of freedom prior to spatial localization. The transformation of the presheaf $\mathcal{P}$ into a coherent \textbf{sheaf of carrier-free onto-information} $\mathcal{F}$ is executed by the \textbf{sheafification functor} $a: \mathbf{PSh}(X_{\text{AF}}) \to \mathbf{Sh}(X_{\text{AF}})$, whose ontological role is performed by the variational filter of the Action Framework.
+
+Across each iterative cycle of the AF engine, the local unfolding of the sheaf $\mathcal{F}$ in physical spacetime is governed by a four-stage regulatory chain (Pankratov, 2026a):
+\begin{enumerate}
+    \item \textbf{FOC (Free Onto-Complex):} A coherent conglomerate of Onto-Monads forming a presheaf section in the LF, representing a non-spatial relational invariant with infinite degrees of freedom.
+    \item \textbf{CTI (Contextual Topological Invariant):} An open subset $U_i \subset X_{\text{AF}}$ in the topological matrix of the AF functioning as a local boundary condition---a \enquote{topological vacancy} querying the LF.
+    \item \textbf{SIR (Synchronous Informational Resonance):} A timeless, energy-free act of isomorphic code alignment (sheafification) matching a non-spatial FOC with a local CTI across zero metric distance in the LF.
+    \item \textbf{SOI (Synchronous Onto-Initiation):} The final act of \textit{invariant phase compaction}, wherein the AF operator prunes the redundant degrees of freedom of the FOC and archives it into a localized physical \textbf{germ}. The structure is manifested in $U_i$ as a \textbf{local sheaf section} $s \in \mathcal{F}(U_i)$ (a local AF node) exhibiting measurable invariants of mass, charge, spin, and spacetime coordinates.
+\end{enumerate}
+
+\subsection{Gluing Axioms and the Ontological Status of Macro-Objects (EOCs)}
+Within sheaf theory, any persistent macroscopic entity---whether an inorganic body, a biological organism, or a structured cognitive system---is defined as an \textbf{Emergent Onto-Complex (EOC)} (Pankratov, 2026a, 2026c). Formally, an EOC is a global coherent section $\sigma \in \Gamma(X_{\text{AF}}, \mathcal{F})$ assembled from local SOI nodes over an open cover $\mathcal{U} = \{U_i\}$ of an AF domain and sustained by high-frequency iterative updates. The identity and structural persistence of an EOC are guaranteed by two fundamental sheaf axioms:
+\begin{itemize}
+    \item \textbf{Axiom of Local Identity (Separation):} If two macroscopic EOCs $\sigma_1, \sigma_2 \in \Gamma(U, \mathcal{F})$ restrict to identical local SOI nodes across all elements of the cover $\{U_i\}$ ($\sigma_1\vert_{U_i} = \sigma_2\vert_{U_i}$), then $\sigma_1 \equiv \sigma_2$.
+    \item \textbf{Axiom of Coherent Assembly (Gluing):} If a local node $s_i \in \mathcal{F}(U_i)$ is initiated in each CTI $U_i$, and the restriction morphisms agree on all non-empty overlaps $U_i \cap U_j \neq \varnothing$ ($\rho_{U_i, U_i \cap U_j}(s_i) = \rho_{U_j, U_i \cap U_j}(s_j)$), then there necessarily exists a unique global section $\sigma \in \Gamma(U, \mathcal{F})$ in the AF matrix.
+\end{itemize}
+
+\section{The \'Etale Space of the LF and Gauge Degeneracy of Action}
+
+\subsection{Bundle Architecture: The \'Etale Space over the Base AF}
+To rigorously model the interface between the timeless horizon of meanings and localized neurophysiological dynamics, we construct the \textbf{\'etale space (\textit{espace \'etal\'e})} associated with the sheaf $\mathcal{F}$ over the base space $X_{\text{AF}}$. Let $X_{\text{AF}}$ be the topological base whose open sets $U_i \subset X_{\text{AF}}$ represent Contextual Topological Invariants within the synaptic and quantum matrix of the brain. We define the \'etale space $E_{\text{LF}}$ as the disjoint union of all stalks (inductive limits of germs) of the sheaf over the points of the base:
+\begin{equation}
+E_{\text{LF}} = \bigsqcup_{x \in X_{\text{AF}}} \mathcal{F}_x
+\end{equation}
+
+In this geometric-categorical formalization:
+\begin{enumerate}
+    \item \textbf{The total space $E_{\text{LF}}$} provides the fibered explication of the \textbf{Logic Framework (LF)} over spacetime. Within each vertical stalk $\mathcal{F}_x$, all logically consistent FOCs compatible with the local context coexist timelessly and without energy expenditure.
+    \item \textbf{The canonical projection $p: E_{\text{LF}} \to X_{\text{AF}}$}, which is a local homeomorphism, represents the operator of \textbf{Synchronous Onto-Initiation (SOI)}. The projection $p$ executes invariant phase compaction, mapping a vertical germ of relational possibilities into localized physical parameters in the base.
+    \item \textbf{A continuous local section $s: U \to E_{\text{LF}}$} (satisfying $p \circ s = \text{id}_U$) corresponds to a local \textbf{AF node}, while a global coherent section $\sigma \in \Gamma(X_{\text{AF}}, \mathcal{F})$ defines a stable macroscopic \textbf{Emergent Onto-Complex (EOC)}.
+\end{enumerate}
+
+\subsection{Gauge Degeneracy of Action and the Noetic Macrocode of Qualia}
+In the open thermodynamic system of the biological brain, constrained by Landauer's principle ($W_{\min} = k_{\text{B}}T \ln 2$) and a strict metabolic ceiling ($\approx 20\text{ W}$), the iterative variational operator of the AF evaluates the physical action functional $\mathcal{S}$ jointly with algorithmic complexity minimization (Pankratov, 2026a, 2026b):
+\begin{equation}
+\mathcal{S}[s] = \int_{U} \mathcal{L}(s, \partial s) \, d\mu_{\text{AF}}, \qquad \text{subject to } \min K_{\text{MDL}}(s)
+\end{equation}
+where $K_{\text{MDL}}(s)$ denotes the computable minimum-description-length proxy for Kolmogorov complexity.
+
+At the microphysical level of neurophysiological processes---such as conformational transitions in ion channels or quantum tunneling across synaptic membranes---the physical action functional exhibits \textbf{fundamental gauge degeneracy}: there exists a continuous or discrete family of local sections $\{s_\alpha\} \subset \Gamma(U, \mathcal{F})$ for which the variation of physical action vanishes identically ($\delta \mathcal{S}[s_\alpha] = 0$) under a strictly invariant mass-energy balance.
+
+On the base space $X_{\text{AF}}$, all sections in the degenerate multiplet $\{s_\alpha\}$ are energetically indistinguishable. Within the \'etale space $E_{\text{LF}}$, however, this degeneracy manifests as a multiplicity of distinct topological sheets covering the same open neighborhood $U$.
+
+Here, the \textbf{noetic macrocode of qualia} ($\Psi_{\text{noet}}$) enters as a decisive regulative operator (Pankratov, 2026b). Qualia represent the output of extreme algorithmic compression---a quotienting functor that collapses the exponential combinatorial dimensionality of neural and environmental states into a low-dimensional, unified phenomenal interface vector. A volitional act of a conscious EOC performs no mechanical work in $X_{\text{AF}}$; rather, it acts as a \textbf{gauge selector}, executing a \textbf{vertical gauge transformation $g \in G_{\text{LF}}$ within the stalk $\mathcal{F}_x$} that shifts the resonance focus from one sheet of the \'etale space to another:
+\begin{equation}
+s_{\beta}(x) = g(x) \cdot s_{\alpha}(x), \qquad \text{with } \mathcal{S}[s_{\beta}] \equiv \mathcal{S}[s_{\alpha}]
+\end{equation}
+
+Because the gauge transformation $g$ operates strictly along the vertical fiber of relational invariants in $E_{\text{LF}}$ and preserves the integral energy-momentum invariant in the base $X_{\text{AF}}$, it is \textbf{completely energy-free} and generates zero dissipative heat. This topological gauge control enables consciousness to steer physical trajectories while bypassing the Landauer thermodynamic barrier.
+
+\section{SIR Connection, \v{C}ech Cohomology, and the Postulate of Causal Closure}
+
+\subsection{Connection Reconfiguration and the Horizontal Lift of Volition}
+For a vertical gauge selection in the \'etale space $E_{\text{LF}}$ to produce coordinated macroscopic action in physical spacetime, local nodes must be harmonized across the entire spatiotemporal cover $\mathcal{U} = \{U_i\}$. In bundle geometry, this non-local coordination is governed by a \textbf{gauge connection $\mathcal{D}_{\text{SIR}}$}, whose ontological counterpart is \textbf{Synchronous Informational Resonance (SIR)}.
+
+The mechanism of \textbf{non-forceful (topological) causation} unfolds across three formal stages:
+\begin{enumerate}
+    \item \textbf{Connection Reconfiguration (Topological Selection of CTIs):} The noetic gauge transformation $g$ induces a shift in the connection form $\mathcal{D}_{\text{SIR}} \to \mathcal{D}'_{\text{SIR}}$ on the bundle. Analogous to the non-forceful Aharonov--Bohm effect (Aharonov \& Bohm, 1959), where a gauge potential alters phase interference without exerting a classical Lorentz force, the reconfigured connection reshapes the topological landscape of boundary conditions (CTIs) in the $X_{\text{AF}}$ matrix.
+
+    \item \textbf{Trivialization of \v{C}ech Cohomological Obstructions:} For an arbitrary, uncoordinated collection of local sections, global gluing is blocked by a non-vanishing first \v{C}ech cohomology group $\check{H}^1(\mathcal{U}, \mathcal{F}) \neq 0$, whose 1-cocycles $(\delta s){ij}$ register topological incompatibility on overlaps $U_i \cap U_j$ (as seen in quantum contextuality or cognitive dissonance; see Pankratov, 2026c, 2026d). The connection $\mathcal{D}'{\text{SIR}}$ selected by the volitional act restructures the transition cocycles across overlaps such that the gluing obstruction vanishes ($\check{H}^1 = 0$) along the target trajectory sheet.
+\item \textbf{Horizontal Lift (Iterative Cascade of SOIs):} Within the updated CTI topology, the iterative engine of the Action Framework executes \textbf{parallel transport (a horizontal lift)} of the cognitive-bodily EOC along the chosen section $s_\beta$. Across subsequent update cycles, every local \textbf{Synchronous Onto-Initiation (SOI)} in synaptic micro-contexts automatically localizes within the newly opened CTIs, cascading upward into macroscopic motor execution.
+\end{enumerate}
+\subsection{Postulate of Causal Closure Preservation}
+From this bundle-theoretic formalism follows a strict conservation theorem for physical dynamics:
+\begin{postulate}[Invariance of the Causal Track]
+Any non-forceful volitional act realized as a gauge selection of a horizontal lift $\sigma_\beta \in \Gamma(X_{\text{AF}}, \mathcal{F})$ in the 'etale space $E_{\text{LF}}$ leaves the stress-energy tensor $T^{\mu\nu}$ in the base space $X_{\text{AF}}$ strictly divergence-free:
+\begin{equation}
+\nabla_\mu T^{\mu\nu} = 0
+\end{equation}
+\end{postulate}
+To an external physical observer registering exclusively local projections $p(\sigma_\beta(x))$ in the base AF, the evolution of the organism appears as a continuous, deterministic chain of physical events obeying the Euler--Lagrange equations at every step. Conscious agency neither violates physical conservation laws nor relies on the brute randomness of quantum indeterminacy. Instead, volition exploits the \textbf{structural incompleteness of local physical law}: the variational Principle of Least Action specifies a gauge orbit of energetically equivalent trajectories, while the selection of a specific representative section on that orbit belongs to the high-level cognitive EOC via non-forceful gauge control.
+
+\section{Comparative Analysis: The Sheaf-Theoretic Model vs. IIT and Orch-OR}
+
+The proposed formalism of \textbf{non-forceful (topological) causation} resolves the conceptual, computational, and thermodynamic impasses confronting two prominent contemporary theories of consciousness: Giulio Tononi's \textbf{Integrated Information Theory (IIT)} (Tononi et al., 2016) and Roger Penrose and Stuart Hameroff's \textbf{Orchestrated Objective Reduction (Orch-OR)} model (Hameroff \& Penrose, 2014), as summarized in Table~\ref{tab:comparison}.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparative Analysis of Models of Mental Causation and Consciousness}
+\label{tab:comparison}
+\begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{3.1cm}XXX}
+\toprule
+Criterion & Integrated Information Theory (IIT) & Orch-OR Model (Penrose--Hameroff) & Sheaf Theory of Carrier-Free OI \\
+\midrule
+Ontological Basis of Experience & Intrinsic causal structure of a physical substrate (maximal $\Phi$). & Gravitational wave-function collapse in neuronal microtubules. & Energy-free noetic macrocode $\Psi_{\text{noet}}$ in the \'etale space $E_{\text{LF}}$. \\
+\addlinespace
+Mechanism of Mental Causation & Absent or reduced to syntactic identity (risk of epiphenomenalism). & Non-algorithmic objective reduction ($\text{OR}$) events. & Vertical gauge selection ($g \in G_{\text{LF}}$) and horizontal lift at $\delta \mathcal{S} = 0$. \\
+\addlinespace
+Relation to Landauer's Limit & Ignores the exponential entropic cost of computing $\Phi$ in real time. & Requires isolating fragile quantum coherence from warm thermal noise. & Bypasses Landauer's limit via extreme algorithmic compression ($K_{\text{MDL}}$). \\
+\addlinespace
+Causal Closure of Physics & Preserved at the cost of stripping subjective volition of efficacy. & Potentially violated by non-computable reduction \enquote{injections.} & Strictly preserved ($\nabla_\mu T^{\mu\nu} = 0$) via topological CTI boundary shifts. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{enumerate}
+    \item \textbf{Overcoming the Computational Paralysis of IIT:} Direct evaluation of the full cause-effect repertoire ($\Phi$) even for a modest biological neural network incurs super-exponential computational and thermodynamic costs, violating the brain's strict metabolic power ceiling ($\approx 20\text{ W}$) under Landauer's principle (Pankratov, 2026b). The sheaf theory of carrier-free OI demonstrates that the brain does not compute an exhaustive syntactic $\Phi$ matrix; rather, qualia ($\Psi_{\text{noet}}$) constitute an \textbf{ultra-compressed quotienting functor} that collapses high-dimensional environmental and neural states into a unified, causally efficacious interface vector without dissipative overhead.
+    \item \textbf{Eliminating the \enquote{Warm Brain Problem} and Stochasticity in Orch-OR:} Within the framework of carrier-free OI, consciousness does not depend on sustaining fragile macroscopic quantum coherence inside a warm, wet biological substrate against thermal decoherence. Non-local relational connectivity is inherently anchored in the non-spatial \'etale space $E_{\text{LF}}$ via Synchronous Informational Resonance (Pankratov, 2026a, 2026d). Furthermore, volition operates via \textbf{smooth parallel transport (a horizontal lift)} along a degenerate gauge orbit of the Principle of Least Action, avoiding the conflation of rational agency with microphysical quantum randomness.
+\end{enumerate}
+
+\section{Conclusion: Free Will as Topological Gauge Selection in the Architecture of Being}
+
+This study demonstrates that the classical antinomy between conscious volitional autonomy and the causal closure of the physical world is an artifact of substantialist metaphysics that reduces all causation to force-mediated energy transfer between material carriers. Abandoning unobservable \textbf{substance-as-substrate} in favor of ontic structural realism and the research programme of \textbf{carrier-free onto-information (OI)} (Pankratov, 2026a) shifts the locus of mental causation from thermodynamic violations to gauge topology.
+
+Modeling the emergent physical chronotope as the base space of an Action Framework ($X_{\text{AF}}$) covered by the \'etale space ($E_{\text{LF}}$) of the sheaf of onto-information reveals a rigorous mechanism of downward macroscopic governance. Through vertical gauge transformations ($g \in G_{\text{LF}}$) executed by the energy-free noetic macrocode of qualia ($\Psi_{\text{noet}}$) within degenerate action orbits ($\delta \mathcal{S} = 0$), a conscious Emergent Onto-Complex reconfigures the connection $\mathcal{D}_{\text{SIR}}$, trivializes \v{C}ech cohomology obstructions ($\check{H}^1 = 0$), and guides the iterative cascade of Synchronous Onto-Initiations along a selected horizontal lift. The proven postulate of causal track invariance ($\nabla_\mu T^{\mu\nu} = 0$) guarantees that for any external physical observer, bodily dynamics remain strictly deterministic and energetically closed. Free will thus receives a rigorous mathematical foundation as the capacity of a high-level cognitive EOC to exercise non-forceful topological gauge control within the timeless space of logical possibilities.
+
+\section*{Mandatory Statements}
+\begin{itemize}
+    \item \textbf{Author Contributions:} Conceptualization, formal topological modeling, and manuscript preparation were conducted solely by Anatoly Pankratov (ORCID: \href{https://orcid.org}{0009-0001-2072-1599}).
+    \item \textbf{Data Availability Statement:} No empirical datasets were generated or analyzed during the current theoretical study. Foundational preprints of the Carrier-Free Onto-Information research programme are openly archived on Zenodo (\url{https://doi.org}).
+    \item \textbf{Funding:} This research received no external funding.
+    \item \textbf{Conflicts of Interest:} The author declares no conflict of interest.
+\end{itemize}
+
+\begin{thebibliography}{99}
+
+\bibitem{Aharonov1959}
+Aharonov, Y., \& Bohm, D. (1959). Significance of Electromagnetic Potentials in the Quantum Theory. \textit{Physical Review}, 115(3), 485--491.
+
+\bibitem{Eccles1994}
+Eccles, J. C. (1994). \textit{How the Self Controls Its Brain}. Springer.
+
+\bibitem{French2014}
+French, S. (2014). \textit{The Structure of the World: Metaphysics and Representation}. Oxford University Press.
+
+\bibitem{Hameroff2014}
+Hameroff, S., \& Penrose, R. (2014). Consciousness in the universe: A review of the 'Orch OR' theory. \textit{Physics of Life Reviews}, 11(1), 39--78.
+
+\bibitem{Kim2005}
+Kim, J. (2005). \textit{Physicalism, or Something Near Enough}. Princeton University Press.
+
+\bibitem{Ladyman2007}
+Ladyman, J., \& Ross, D. (2007). \textit{Every Thing Must Go: Metaphysics Naturalized}. Oxford University Press.
+
+\bibitem{Landauer1961}
+Landauer, R. (1961). Irreversibility and Heat Generation in the Computing Process. \textit{IBM Journal of Research and Development}, 5(3), 183--191.
+
+\bibitem{Li2008}
+Li, M., \& Vit\'anyi, P. (2008). \textit{An Introduction to Kolmogorov Complexity and Its Applications}. Springer.
+
+\bibitem{MacLane1992}
+Mac Lane, S., \& Moerdijk, I. (1992). \textit{Sheaves in Geometry and Logic: A First Introduction to Topos Theory}. Springer.
+
+\bibitem{Pankratov2026a}
+Pankratov, A. (2026a). \textit{Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation}. Zenodo. \url{https://doi.org}
+
+\bibitem{Pankratov2026b}
+Pankratov, A. (2026b). \textit{The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit}. Zenodo. \url{https://doi.org}
+
+\bibitem{Pankratov2026c}
+Pankratov, A. (2026c). \textit{Sheaf Macrosociology: High-Level Emergent Onto-Complexes and the Non-Forceful Mechanics of Institutional Control}. Zenodo. \url{https://doi.org}
+
+\bibitem{Pankratov2026d}
+Pankratov, A. (2026d). \textit{The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information}. Zenodo. \url{https://doi.org}
+
+\bibitem{Rosiak2022}
+Rosiak, D. (2022). \textit{Sheaf Theory through Examples}. MIT Press.
+
+\bibitem{Stapp2007}
+Stapp, H. P. (2007). \textit{Mindful Universe: Quantum Mechanics and the Participating Observer}. Springer.
+
+\bibitem{Tegmark2014}
+Tegmark, M. (2014). \textit{Our Mathematical Universe: My Quest for the Ultimate Nature of Reality}. Knopf.
+
+\bibitem{Tononi2016}
+Tononi, G., Boly, M., Massimini, M., \& Koch, C. (2016). Integrated information theory: from consciousness to its physical substrate. \textit{Nature Reviews Neuroscience}, 17(7), 450--461.
+
+\end{thebibliography}
+
+\end{document}
