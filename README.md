@@ -1,76 +1,24 @@
-# Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections
+# Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information
 
-[![Preprint](https://shields.io)](#repository-contents)
-[![Topic](https://shields.io)](#overview)
-[![Mathematics](https://shields.io)](#key-contributions)
+**Author:** Anatoly Pankratov ([ORCID: 0009-0001-2072-1599](https://orcid.org))  
+**Date:** December 2026  
+**License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org)
 
-> **Short Description (EN):** A sheaf-theoretic and gauge-connection resolution to downward mental causation. Qualia act as an energy-free vertical gauge selector on degenerate Principle of Least Action trajectories, preserving physical causal closure ($\nabla_\mu T^{\mu\nu} = 0$) and bypassing the Landauer limit without quantum randomness.
->
-> **Краткое описание (RU):** Формальное решение проблемы ментальной каузальности через теорию пучков, этальных пространств и калибровочных связностей. Квалиа работают как безэнергетический селектор на вырожденных траекториях принципа наименьшего действия, сохраняя причинную замкнутость физического мира ($\nabla_\mu T^{\mu\nu} = 0$) и обходя предел Ландауэра.
+## Overview
+This repository contains the bilingual LaTeX source files, compiled PDFs, and terminological glossary for a study within the **Carrier-Free Onto-Information (OI)** research programme. 
 
----
+The paper resolves the classical conflict between autonomous volitional agency and the causal closure of the physical world ($\nabla_\mu T^{\mu\nu} = 0$) without invoking energy-violating force interactions. By modeling the emergent physical chronotope as the base space of an Action Framework ($X_{\mathrm{AF}}$) covered by the étale space ($E_{\mathrm{LF}}$) of the sheaf of onto-information, we show that qualia ($\Psi_{\mathrm{noet}}$)—acting as an ultra-compressed noetic macrocode bypassing Landauer's thermodynamic limit—execute energy-free vertical gauge transformations ($g \in G_{\mathrm{LF}}$) within degenerate action orbits ($\delta \mathcal{S} = 0$). Reconfiguring the gauge connection of Synchronous Informational Resonance ($\mathcal{D}_{\mathrm{SIR}}$) trivializes Čech cohomology obstructions ($\check{H}^1 = 0$) and guides the iterative cascade of Synchronous Onto-Initiations (SOIs) along a selected horizontal lift.
 
-## Overview / О проекте
+## Repository Contents
+- `mental-causation-sheaf-oi.pdf` — English manuscript (compiled PDF)
+- `mental-causation-sheaf-oi.tex` — English manuscript (self-contained LaTeX source)
+- `mental-causation-sheaf-oi-ru.pdf` — Russian manuscript (compiled PDF)
+- `mental-causation-sheaf-oi-ru.tex` — Russian manuscript (self-contained LaTeX source)
+- `glossary_OI_v3.md` — Bilingual (English–Russian) ontological and mathematical glossary of the OI research programme
 
-This repository hosts the LaTeX source files and preprints for the research paper **"Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in the Theory of Substrateless Onto-Information"** (*«Топологическая архитектура ментальной каузальности: аппарат пучков, этальных пространств и калибровочных связностей в теории бессубстратной онто-информации»*).
-
-The study addresses Jaegwon Kim’s **causal exclusion problem** by replacing classical force-based (energetic) models of mind–matter interaction with a topological framework grounded in **ontic structural realism**, **sheaf theory**, and **fiber bundles**.
-
----
-
-## Key Contributions / Основные положения
-
-* **Étale Space Architecture ($E_{\text{LF}} \to X_{\text{AF}}$):** Physical spacetime is modeled as the base space of an *Action Framework* ($X_{\text{AF}}$ / $X_{\text{КД}}$), fibered beneath the étale space of a *Logic Framework* ($E_{\text{LF}}$ / $E_{\text{ЛК}}$) containing pure relational invariants.
-* **Gauge Degeneracy of Least Action ($\delta \mathcal{S} = 0$):** At the neurophysiological micro-level, the variational functional of the Principle of Least Action exhibits fundamental gauge degeneracy, generating an orbit of thermodynamically equivalent trajectories.
-* **Qualia as a Noetic Macrocode ($\Psi_{\text{noet}}$):** Phenomenal experience operates as an ultra-compressed quotienting functor optimized to bypass Landauer’s thermodynamic limit ($W_{\min} = k_{\text{B}} T \ln 2$), acting as an energy-free vertical gauge selector ($g \in G_{\text{LF}}$).
-* **Connection Reconfiguration & Cohomology:** Volitional agency modifies the gauge connection of Synchronous Informational Resonance ($\mathcal{D}_{\text{SIR}}$) and trivializes Čech cohomology obstructions ($\check{H}^1$), guiding Synchronous Onto-Initiations (SOI) along a chosen horizontal lift.
-* **Strict Causal Closure ($\nabla_\mu T^{\mu\nu} = 0$):** The physical stress-energy tensor remains strictly divergence-free, dissolving the dilemma between epiphenomenalism and quantum stochasticity while overcoming the computational and thermal limits of **IIT** and **Orch-OR**.
-
----
-
-## Repository Contents / Содержимое репозитория
-
-| File | Language | Description |
-| :--- | :--- | :--- |
-| `mental_causation_sheaf_theory_ru.tex` | Russian | Full LaTeX source of the Russian preprint (T2A encoding, `babel`). |
-| `mental_causation_sheaf_theory_ru.pdf` | Russian | Compiled PDF of the Russian preprint (T2A encoding, `babel`). |
-
----
-
-## Compilation / Сборка из исходников
-
-To compile the `.tex` files locally using `pdflatex`
-
-For the Russian version, ensure `texlive-lang-cyrillic` is installed:
-
-```bash
-pdflatex mental_causation_sheaf_theory_ru.tex
-```
-
----
-
-## Citation / Цитирование
-
-If you reference this preprint in your research, please cite:
-
-```bibtex
-@misc{onto_info_sheaf_2026,
-  author       = {[Anatoly Pankratov]},
-  title        = {Topological Architecture of Mental Causation: Sheaf Theory, \'Etale Spaces, and Gauge Connections in the Theory of Substrateless Onto-Information},
-  year         = {2026},
-  howpublished = {Preprint},
-  url          = {https://github.com/a-pankratov/Mental-Causation}
-}
-```
-
----
-
-## Related Work / Связанные исследования
-
-This manuscript is the second part of the research cycle on **Substrateless Onto-Information and Synchronous Onto-Initiation** (*«За пределами субстанции: теория бессубстратной онто-информации и синхронной онто-инициации»*).
-
----
-
-## License / Лицензия
-
-Данная работа распространяется под лицензией Creative Commons Attribution 4.0 International License (CC-BY 4.0).
+## Research Programme: Carrier-Free Onto-Information (OI)
+- **Foundational Core:** *Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation* — [DOI: 10.5281/zenodo.24793964](https://doi.org)
+- **Related Studies in the Programme:**
+  - *The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit* — [DOI: 10.5281/zenodo.24807938](https://doi.org)
+  - *Sheaf Macrosociology: High-Level Emergent Onto-Complexes and the Non-Forceful Mechanics of Institutional Control* — [DOI: 10.5281/zenodo.24849504](https://doi.org)
+  - *The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information* — [DOI: 10.5281/zenodo.24852725](https://doi.org)
