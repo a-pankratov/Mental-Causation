@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: "Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information"
 message: "If you use or cite this preprint, please cite it using the metadata from this file."
-type: article
+type: software
 authors:
   - family-names: "Pankratov"
     given-names: "Anatoly"
