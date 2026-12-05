@@ -8,32 +8,19 @@ authors:
     orcid: "https://orcid.org"
 version: "1.0.0"
 doi: "10.5281/zenodo.24873129"
-date-released: "2026-11-21"
+date-released: 2026-11-21
 license: "CC-BY-4.0"
 url: "https://doi.org"
-abstract: >-
-  This paper proposes a formal topological resolution to the problem of downward
-  mental causation, reconciling autonomous volitional agency with the causal
-  closure of the physical world. Building upon the foundational research
-  programme of carrier-free onto-information (OI), the study models the emergent
-  physical chronotope as the base space of an Action Framework (X_AF), over
-  which the étale space (E_LF) of the sheaf of onto-information is fibered.
-  Qualia (Ψ_noet), conceptualized as an ultra-compressed noetic macrocode
-  bypassing Landauer's thermodynamic limit, execute energy-free vertical gauge
-  transformations within degenerate action orbits (δS = 0), reconfiguring the
-  gauge connection of Synchronous Informational Resonance (D_SIR) and
-  trivializing Čech cohomology obstructions (H¹ = 0) while keeping the
-  stress-energy tensor strictly divergence-free (∇_μ T^μν = 0).
 keywords:
   - mental causation
   - causal exclusion problem
   - carrier-free onto-information
   - sheaf theory
-  - étale space
-  - Čech cohomology
+  - etale space
+  - Cech cohomology
   - qualia
   - Principle of Least Action
-  - Landauer's principle
+  - Landauer principle
   - ontic structural realism
 identifiers:
   - type: doi
@@ -43,7 +30,7 @@ identifiers:
     value: "10.5281/zenodo.24873128"
     description: "Concept DOI (all versions)"
 references:
-  - type: article
+  - type: generic
     title: "Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation"
     authors:
       - family-names: "Pankratov"
