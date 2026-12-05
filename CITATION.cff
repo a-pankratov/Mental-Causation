@@ -38,3 +38,14 @@ references:
         orcid: "https://orcid.org"
     doi: "10.5281/zenodo.24793964"
     year: 2026
+preferred-citation:
+  type: article
+  title: "Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information"
+  authors:
+    - family-names: "Pankratov"
+      given-names: "Anatoly"
+      orcid: "https://orcid.org"
+  doi: "10.5281/zenodo.24873129"
+  year: 2026
+  publisher:
+    name: "Zenodo"
